@@ -50,7 +50,7 @@ const socialLinks = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/purnet-moirangthem-460a63b3/",
+    href: "https://www.linkedin.com/in/purnet-moirangthem",
     Icon: Linkedin,
   },
 ];
